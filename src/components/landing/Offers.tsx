@@ -12,9 +12,9 @@ const ACCENTS: Record<string, { border: string; glow: string; text: string }> = 
     text: "text-ember-soft",
   },
   cream: {
-    border: "border-cream/25",
-    glow: "from-cream/10",
-    text: "text-cream",
+    border: "border-ink/25",
+    glow: "from-ink/[0.08]",
+    text: "text-ink",
   },
 };
 
@@ -29,7 +29,7 @@ export default function Offers() {
         className="mb-10 text-center"
       >
         <p className="text-sm font-bold text-ember-soft">پیشنهادهای ویژه</p>
-        <h2 className="section-title mt-2 text-3xl text-cream sm:text-4xl">
+        <h2 className="section-title mt-2 text-3xl text-ink sm:text-4xl">
           معامله‌های این هفته
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-muted">
@@ -56,14 +56,14 @@ export default function Offers() {
                 className={`absolute -left-16 -top-16 h-48 w-48 rounded-full bg-gradient-to-br ${accent.glow} to-transparent blur-2xl`}
               />
               <div className="flex items-start justify-between gap-3">
-                <h3 className="text-lg font-bold text-cream">{deal.title}</h3>
+                <h3 className="text-lg font-bold text-ink">{deal.title}</h3>
                 <span className={`font-display text-3xl font-black ${accent.text}`}>
                   {deal.discount}
                 </span>
               </div>
               <p className="mt-3 min-h-16 text-sm leading-7 text-muted">{deal.desc}</p>
               <div className="mt-4 flex items-center justify-between gap-3">
-                <span className="rounded-lg border border-dashed border-line px-3 py-1.5 font-display text-xs tracking-widest text-cream">
+                <span className="rounded-lg border border-dashed border-line bg-sand/60 px-3 py-1.5 font-display text-xs tracking-widest text-ink">
                   {deal.code}
                 </span>
                 {product && (

@@ -65,7 +65,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0b0906",
+  themeColor: "#fdfbf7",
 };
 
 export default function RootLayout({
@@ -73,7 +73,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="fa" dir="rtl" className={`${vazir.variable} ${grotesk.variable}`}>
-      <body className="min-h-screen bg-ink font-sans text-cream">
+      <body className="min-h-screen bg-paper font-sans text-ink">
         <CartProvider>
           <Navbar />
           <main>{children}</main>

@@ -75,7 +75,7 @@ export default function Navbar() {
                   className={`rounded-full px-4 py-2 text-sm transition-colors ${
                     active
                       ? "bg-ember/15 font-bold text-ember-soft"
-                      : "text-muted hover:bg-white/5 hover:text-cream"
+                      : "text-muted hover:bg-ink/[0.05] hover:text-ink"
                   }`}
                 >
                   {l.label}
@@ -92,7 +92,7 @@ export default function Navbar() {
           <Link
             href="/cart"
             aria-label="سبد خرید"
-            className="relative rounded-full border border-line bg-white/5 p-2.5 text-cream transition-colors hover:border-ember/60 hover:bg-ember/10"
+            className="relative rounded-full border border-line bg-white/80 p-2.5 text-ink transition-colors hover:border-ember/50 hover:bg-white hover:shadow-md hover:shadow-ink/5"
           >
             <CartIcon />
             {hydrated && count > 0 && (
@@ -106,7 +106,7 @@ export default function Navbar() {
             aria-label="باز و بسته کردن منو"
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="rounded-full border border-line bg-white/5 p-2.5 text-cream lg:hidden"
+            className="rounded-full border border-line bg-white/80 p-2.5 text-ink transition-colors hover:bg-white lg:hidden"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" className="h-5 w-5">
               {open ? (
@@ -140,7 +140,7 @@ export default function Navbar() {
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className="block rounded-xl px-3 py-3 text-base text-cream/90 hover:bg-white/5"
+                    className="block rounded-xl px-3 py-3 text-base text-ink/90 hover:bg-ink/[0.05]"
                   >
                     {l.label}
                   </Link>

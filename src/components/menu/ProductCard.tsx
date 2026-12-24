@@ -75,14 +75,14 @@ export default function ProductCard({
             </span>
           )}
           {product.oldPrice && (
-            <span className="absolute left-3 top-3 rounded-full bg-ink/80 px-2.5 py-1 text-xs font-bold text-ember-soft backdrop-blur">
+            <span className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-xs font-bold text-ember-soft shadow-md">
               {faNum(Math.round((1 - product.price / product.oldPrice) * 100))}٪ تخفیف
             </span>
           )}
         </div>
         <div className="flex flex-1 flex-col gap-2 p-4">
           <div className="flex items-baseline justify-between gap-2">
-            <h3 className="text-base font-bold text-cream">{product.name}</h3>
+            <h3 className="text-base font-bold text-ink">{product.name}</h3>
             <span className="font-display shrink-0 text-[10px] tracking-wider text-muted">
               {product.latin}
             </span>
@@ -107,7 +107,7 @@ export default function ProductCard({
               {product.customizable && (
                 <Link
                   href={`/customize?prefill=${product.id}`}
-                  className="rounded-full border border-line px-3.5 py-2 text-xs font-bold text-cream transition-colors hover:border-ember/60 hover:bg-ember/10"
+                  className="rounded-full border border-line bg-white px-3.5 py-2 text-xs font-bold text-ink transition-colors hover:border-ember/50 hover:bg-ember/10"
                 >
                   سفارشی‌سازی
                 </Link>
@@ -118,8 +118,8 @@ export default function ProductCard({
                 aria-label={`افزودن ${product.name} به سبد`}
                 className={`grid h-10 w-10 place-items-center rounded-full text-lg font-bold transition-all ${
                   added
-                    ? "scale-110 bg-emerald-500 text-ink"
-                    : "bg-ember text-ink hover:scale-110"
+                    ? "scale-110 bg-emerald-600 text-white"
+                    : "bg-ember text-white hover:scale-110"
                 }`}
               >
                 {added ? "✓" : "+"}

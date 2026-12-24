@@ -73,7 +73,7 @@ export default function Scene3D({
             />
           )}
           {gated && (
-            <div className="absolute inset-0 grid place-items-center bg-ink/70 backdrop-blur-sm">
+            <div className="absolute inset-0 grid place-items-center bg-paper/75 backdrop-blur-sm">
               <button
                 type="button"
                 onClick={() => setForced(true)}

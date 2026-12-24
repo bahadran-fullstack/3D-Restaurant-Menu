@@ -27,8 +27,8 @@ function TabButton({
       aria-pressed={active}
       className={`flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-sm transition-all ${
         active
-          ? "border-ember bg-ember text-ink font-bold shadow-[0_8px_30px_-8px_rgba(255,122,26,0.6)]"
-          : "border-line bg-white/5 text-muted hover:border-ember/50 hover:text-cream"
+          ? "border-ember bg-ember text-ink font-bold shadow-[0_8px_30px_-8px_rgba(234,88,12,0.45)]"
+          : "border-line bg-white text-muted hover:border-ember/50 hover:text-ink"
       }`}
     >
       <span aria-hidden>{emoji}</span>
@@ -57,7 +57,7 @@ export default function MenuBrowser() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 pb-24 sm:px-6">
-      <div className="sticky top-16 z-30 -mx-4 border-b border-line bg-ink/90 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6">
+      <div className="glass sticky top-16 z-30 -mx-4 border-b border-line px-4 py-3 sm:-mx-6 sm:px-6">
         <div className="no-scrollbar flex gap-2 overflow-x-auto">
           <TabButton
             active={!cat}

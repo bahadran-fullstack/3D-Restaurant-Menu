@@ -28,7 +28,7 @@ export default function BuilderTeaser() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-sm font-bold text-ember-soft">بخش شخصی‌سازی</p>
-            <h2 className="section-title mt-2 text-3xl text-cream sm:text-4xl">
+            <h2 className="section-title mt-2 text-3xl text-ink sm:text-4xl">
               برگر تو،
               <span className="gradient-text"> قانونِ تو</span>
             </h2>
@@ -44,10 +44,10 @@ export default function BuilderTeaser() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: i * 0.08 }}
-                  className="rounded-2xl border border-line bg-white/[0.03] p-4"
+                  className="rounded-2xl border border-line bg-sand/60 p-4"
                 >
                   <span className="text-lg">{b.icon}</span>
-                  <p className="mt-1.5 text-sm font-bold text-cream">{b.title}</p>
+                  <p className="mt-1.5 text-sm font-bold text-ink">{b.title}</p>
                   <p className="mt-1 text-xs leading-6 text-muted">{b.desc}</p>
                 </motion.li>
               ))}
@@ -64,7 +64,7 @@ export default function BuilderTeaser() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="relative h-[46vh] min-h-[320px] overflow-hidden rounded-3xl border border-line bg-ink/40"
+            className="relative h-[46vh] min-h-[320px] overflow-hidden rounded-3xl border border-line bg-sand/60"
           >
             <Scene3D
               className="h-full w-full"
@@ -73,7 +73,7 @@ export default function BuilderTeaser() {
               autoRotate
               showBoard={false}
             />
-            <span className="chip glass absolute bottom-3 right-3 !text-cream/80">
+            <span className="chip glass absolute bottom-3 right-3 !text-ink/70">
               مدل واقعی — قابل چرخش
             </span>
           </motion.div>

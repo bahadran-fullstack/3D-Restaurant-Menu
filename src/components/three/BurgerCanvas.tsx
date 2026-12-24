@@ -65,44 +65,45 @@ function CameraRig({ view }: { view: ViewPreset }) {
 function Stage({ quality }: { quality: Quality }) {
   return (
     <>
-      <ambientLight intensity={0.35} />
-      <directionalLight position={[4, 6, 3]} intensity={1.15} color="#ffe7c4" />
-      <directionalLight position={[-5, 3, -4]} intensity={0.45} color="#9db8ff" />
+      {/* bright daylight studio tuned for the light theme */}
+      <ambientLight intensity={0.55} />
+      <directionalLight position={[4, 6, 3]} intensity={1.0} color="#fff6e6" />
+      <directionalLight position={[-5, 3, -4]} intensity={0.55} color="#e8eefc" />
       <pointLight
         position={[0, 3.4, 2.6]}
-        intensity={5}
+        intensity={4.5}
         decay={2}
         distance={14}
-        color="#ffd9a8"
+        color="#ffffff"
       />
       <Environment resolution={128} frames={1}>
         <Lightformer
           form="rect"
-          intensity={3}
-          color="#ffd9a0"
+          intensity={2.6}
+          color="#ffffff"
           position={[0, 5, 2]}
           rotation-x={Math.PI / 2}
           scale={[8, 4, 1]}
         />
         <Lightformer
           form="rect"
-          intensity={1.6}
-          color="#ffb36b"
+          intensity={1.5}
+          color="#ffe3bd"
           position={[-5, 2, -3]}
           rotation-y={Math.PI / 2}
           scale={[6, 3, 1]}
         />
         <Lightformer
           form="rect"
-          intensity={1.2}
-          color="#bcd4ff"
+          intensity={1.1}
+          color="#dfe8ff"
           position={[5, 1.5, 3]}
           rotation-y={-Math.PI / 2}
           scale={[6, 3, 1]}
         />
         <Lightformer
           form="circle"
-          intensity={2}
+          intensity={1.8}
           color="#ffffff"
           position={[0, 1, 8]}
           scale={3}
@@ -110,12 +111,12 @@ function Stage({ quality }: { quality: Quality }) {
       </Environment>
       <ContactShadows
         position={[0, -0.13, 0]}
-        opacity={0.55}
+        opacity={0.32}
         scale={10}
-        blur={2.6}
+        blur={3}
         far={4.5}
         resolution={quality === "high" ? 512 : 256}
-        color="#000000"
+        color="#8a5a33"
       />
     </>
   );

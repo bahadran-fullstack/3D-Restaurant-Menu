@@ -16,7 +16,7 @@ export default function Story() {
           className="mx-auto max-w-2xl text-center"
         >
           <p className="text-sm font-bold text-ember-soft">داستان برند</p>
-          <h2 className="section-title mt-2 text-3xl text-cream sm:text-4xl">
+          <h2 className="section-title mt-2 text-3xl text-ink sm:text-4xl">
             از یک ایدهٔ ساده: «مشتری خودش بسازد»
           </h2>
           <p className="mt-4 text-sm leading-8 text-muted">
@@ -50,7 +50,7 @@ export default function Story() {
                 </span>
               </div>
               <div className="p-5">
-                <h3 className="text-lg font-bold text-cream">{step.title}</h3>
+                <h3 className="text-lg font-bold text-ink">{step.title}</h3>
                 <p className="mt-2 text-sm leading-7 text-muted">{step.desc}</p>
               </div>
             </motion.article>
@@ -64,7 +64,7 @@ export default function Story() {
           transition={{ duration: 0.7 }}
           className="mx-auto mt-12 max-w-3xl rounded-3xl border border-ember/30 bg-ember/5 p-6 text-center"
         >
-          <p className="text-base leading-8 text-cream">
+          <p className="text-base leading-8 text-ink">
             «ما غذای خوب پختن را به گریل واگذار نکرده‌ایم؛ اما ساختنِ سلیقه را به
             خودِ مشتری. نتیجه: هر سفارش STACKD، فقط برای یک نفر طراحی شده — برای
             همان کسی که آن را سفارش داده.»

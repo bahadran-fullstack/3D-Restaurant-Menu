@@ -9,7 +9,7 @@ import { DELIVERY_FEE, FREE_DELIVERY_THRESHOLD } from "@/lib/menu-data";
 
 function BurgerThumb() {
   return (
-    <div className="grid h-20 w-20 shrink-0 place-items-center rounded-2xl border border-line bg-ink/60 text-3xl">
+    <div className="grid h-20 w-20 shrink-0 place-items-center rounded-2xl border border-line bg-sand text-3xl">
       🍔
     </div>
   );
@@ -28,7 +28,7 @@ export default function CartClient() {
     return (
       <div className="mx-auto max-w-xl px-4 py-24 text-center">
         <p className="text-6xl">🛒</p>
-        <h2 className="section-title mt-6 text-2xl text-cream">سبد خرید خالی است</h2>
+        <h2 className="section-title mt-6 text-2xl text-ink">سبد خرید خالی است</h2>
         <p className="mt-3 text-sm leading-7 text-muted">
           هنوز چیزی انتخاب نکرده‌ای؛ یک برگر کلاسیک اضافه کن یا برو سراغ سازندهٔ
           سه‌بعدی و برگر دلخواهت را بساز.
@@ -53,13 +53,13 @@ export default function CartClient() {
       {/* items */}
       <div className="space-y-4">
         <div className="flex items-center justify-between">
-          <h2 className="text-lg font-bold text-cream">
+          <h2 className="text-lg font-bold text-ink">
             اقلام سفارش ({faNum(count)})
           </h2>
           <button
             type="button"
             onClick={clear}
-            className="text-xs text-muted transition-colors hover:text-red-400"
+            className="text-xs text-muted transition-colors hover:text-red-600"
           >
             پاک‌کردن سبد
           </button>
@@ -93,7 +93,7 @@ export default function CartClient() {
               <div className="min-w-0 flex-1">
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
-                    <h3 className="truncate text-sm font-bold text-cream">
+                    <h3 className="truncate text-sm font-bold text-ink">
                       {item.name}
                     </h3>
                     {item.config && (
@@ -108,7 +108,7 @@ export default function CartClient() {
                 </div>
 
                 <div className="mt-3 flex flex-wrap items-center gap-2">
-                  <div className="flex items-center gap-1 rounded-full border border-line bg-ink/60 p-1">
+                  <div className="flex items-center gap-1 rounded-full border border-line bg-white p-1 shadow-sm">
                     <button
                       type="button"
                       aria-label="کاهش تعداد"
@@ -117,7 +117,7 @@ export default function CartClient() {
                           ? remove(item.key)
                           : setQty(item.key, item.qty - 1)
                       }
-                      className="grid h-7 w-7 place-items-center rounded-full text-cream/80 hover:bg-white/10"
+                      className="grid h-7 w-7 place-items-center rounded-full text-ink/70 hover:bg-ink/[0.06]"
                     >
                       −
                     </button>
@@ -128,7 +128,7 @@ export default function CartClient() {
                       type="button"
                       aria-label="افزایش تعداد"
                       onClick={() => setQty(item.key, item.qty + 1)}
-                      className="grid h-7 w-7 place-items-center rounded-full text-cream/80 hover:bg-white/10"
+                      className="grid h-7 w-7 place-items-center rounded-full text-ink/70 hover:bg-ink/[0.06]"
                     >
                       +
                     </button>
@@ -147,7 +147,7 @@ export default function CartClient() {
                   <button
                     type="button"
                     onClick={() => remove(item.key)}
-                    className="ms-auto text-[11px] text-muted transition-colors hover:text-red-400"
+                    className="ms-auto text-[11px] text-muted transition-colors hover:text-red-600"
                   >
                     حذف
                   </button>
@@ -161,17 +161,17 @@ export default function CartClient() {
       {/* summary */}
       <aside className="lg:sticky lg:top-24 lg:self-start">
         <div className="card p-5">
-          <h2 className="text-lg font-bold text-cream">خلاصهٔ سفارش</h2>
+          <h2 className="text-lg font-bold text-ink">خلاصهٔ سفارش</h2>
           <dl className="mt-4 space-y-3 text-sm">
             <div className="flex justify-between text-muted">
               <dt>جمع اقلام ({faNum(count)})</dt>
-              <dd className="text-cream">{faPrice(subtotal)}</dd>
+              <dd className="text-ink">{faPrice(subtotal)}</dd>
             </div>
             <div className="flex justify-between text-muted">
               <dt>هزینهٔ پیک</dt>
-              <dd className="text-cream">
+              <dd className="text-ink">
                 {freeDelivery ? (
-                  <span className="font-bold text-emerald-400">رایگان 🎉</span>
+                  <span className="font-bold text-emerald-600">رایگان 🎉</span>
                 ) : (
                   faPrice(DELIVERY_FEE)
                 )}
@@ -179,7 +179,7 @@ export default function CartClient() {
             </div>
             <div className="border-t border-line pt-3">
               <div className="flex justify-between">
-                <dt className="font-bold text-cream">مبلغ قابل پرداخت</dt>
+                <dt className="font-bold text-ink">مبلغ قابل پرداخت</dt>
                 <dd className="text-lg font-black text-ember-soft">
                   {faPrice(subtotal + (freeDelivery ? 0 : DELIVERY_FEE))}
                 </dd>
@@ -206,7 +206,7 @@ export default function CartClient() {
           </Link>
           <Link
             href="/menu"
-            className="mt-3 block text-center text-xs text-muted transition-colors hover:text-cream"
+            className="mt-3 block text-center text-xs text-muted transition-colors hover:text-ink"
           >
             ← افزودن آیتم دیگر
           </Link>

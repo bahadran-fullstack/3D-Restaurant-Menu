@@ -17,7 +17,7 @@ export default function Logo({ size = 38 }: { size?: number }) {
         <rect x="13" y="32.5" width="38" height="5.5" rx="2.75" fill="#f2a93b" />
         <rect x="13" y="41" width="38" height="10" rx="5" fill="#f6efe4" />
       </svg>
-      <span className="font-display text-lg font-bold tracking-[0.18em] text-cream">
+      <span className="font-display text-lg font-bold tracking-[0.18em] text-ink">
         STACKD
       </span>
     </span>

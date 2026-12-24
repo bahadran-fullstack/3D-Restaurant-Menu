@@ -36,7 +36,7 @@ export default function Hero() {
         className="absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(#f6efe4 1px, transparent 1px), linear-gradient(90deg, #f6efe4 1px, transparent 1px)",
+            "linear-gradient(#231712 1px, transparent 1px), linear-gradient(90deg, #231712 1px, transparent 1px)",
           backgroundSize: "56px 56px",
         }}
       />
@@ -57,7 +57,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.08 }}
-            className="section-title mt-5 text-[clamp(2.4rem,6.5vw,4.6rem)] text-cream"
+            className="section-title mt-5 text-[clamp(2.4rem,6.5vw,4.6rem)] text-ink"
           >
             برگرت را
             <span className="gradient-text"> لایه‌به‌لایه </span>
@@ -129,7 +129,7 @@ export default function Hero() {
               key={c.text}
               aria-hidden
               style={{ animationDelay: c.delay }}
-              className={`chip glass absolute ${c.className} hidden animate-float !border-ember/30 !text-cream/80 md:inline-flex`}
+              className={`chip glass absolute ${c.className} hidden animate-float !border-ember/30 !text-ink/75 md:inline-flex`}
             >
               {c.text}
             </span>

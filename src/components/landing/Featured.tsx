@@ -18,7 +18,7 @@ export default function Featured() {
           transition={{ duration: 0.5 }}
         >
           <p className="text-sm font-bold text-ember-soft">امضای STACKD</p>
-          <h2 className="section-title mt-2 text-3xl text-cream sm:text-4xl">
+          <h2 className="section-title mt-2 text-3xl text-ink sm:text-4xl">
             برگرهایی که لایه‌به‌لایه ساخته می‌شوند
           </h2>
           <p className="mt-3 max-w-xl text-sm leading-7 text-muted">

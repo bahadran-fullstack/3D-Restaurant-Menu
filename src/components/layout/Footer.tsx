@@ -40,7 +40,7 @@ export default function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="اینستاگرام"
-              className="rounded-full border border-line bg-white/5 p-2.5 text-muted transition-colors hover:border-ember/60 hover:text-ember-soft"
+              className="rounded-full border border-line bg-white p-2.5 text-muted shadow-sm transition-colors hover:border-ember/50 hover:text-ember-soft"
             >
               <InstagramIcon />
             </a>
@@ -49,7 +49,7 @@ export default function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="تلگرام"
-              className="rounded-full border border-line bg-white/5 p-2.5 text-muted transition-colors hover:border-ember/60 hover:text-ember-soft"
+              className="rounded-full border border-line bg-white p-2.5 text-muted shadow-sm transition-colors hover:border-ember/50 hover:text-ember-soft"
             >
               <TelegramIcon />
             </a>
@@ -58,7 +58,7 @@ export default function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="ایکس"
-              className="rounded-full border border-line bg-white/5 p-2.5 text-muted transition-colors hover:border-ember/60 hover:text-ember-soft"
+              className="rounded-full border border-line bg-white p-2.5 text-muted shadow-sm transition-colors hover:border-ember/50 hover:text-ember-soft"
             >
               <XIcon />
             </a>
@@ -66,7 +66,7 @@ export default function Footer() {
         </div>
 
         <nav aria-label="دسترسی سریع">
-          <h3 className="section-title mb-4 text-base text-cream">دسترسی سریع</h3>
+          <h3 className="section-title mb-4 text-base text-ink">دسترسی سریع</h3>
           <ul className="space-y-2.5 text-sm text-muted">
             <li><Link href="/menu" className="transition-colors hover:text-ember-soft">منوی کامل</Link></li>
             <li><Link href="/customize" className="transition-colors hover:text-ember-soft">ساخت برگر دلخواه</Link></li>
@@ -76,7 +76,7 @@ export default function Footer() {
         </nav>
 
         <nav aria-label="دسته‌بندی منو">
-          <h3 className="section-title mb-4 text-base text-cream">دسته‌بندی‌ها</h3>
+          <h3 className="section-title mb-4 text-base text-ink">دسته‌بندی‌ها</h3>
           <ul className="grid grid-cols-2 gap-2.5 text-sm text-muted">
             {CATEGORIES.map((c) => (
               <li key={c.id}>
@@ -89,7 +89,7 @@ export default function Footer() {
         </nav>
 
         <div className="space-y-3 text-sm text-muted">
-          <h3 className="section-title mb-4 text-base text-cream">تماس و ساعات</h3>
+          <h3 className="section-title mb-4 text-base text-ink">تماس و ساعات</h3>
           <p>{BRAND.address}</p>
           <p>
             <a href={BRAND.phoneHref} className="transition-colors hover:text-ember-soft">

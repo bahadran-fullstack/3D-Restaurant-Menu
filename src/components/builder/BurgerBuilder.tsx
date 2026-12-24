@@ -56,7 +56,7 @@ function Stepper({
   onSet: (n: number) => void;
 }) {
   return (
-    <div className="flex items-center gap-1 rounded-full border border-line bg-ink/60 p-1">
+    <div className="flex items-center gap-1 rounded-full border border-line bg-white p-1 shadow-sm">
       <button
         type="button"
         aria-label="کاهش"
@@ -64,7 +64,7 @@ function Stepper({
           e.stopPropagation();
           onSet(Math.max(min, qty - 1));
         }}
-        className="grid h-7 w-7 place-items-center rounded-full text-cream/80 hover:bg-white/10 disabled:opacity-30"
+        className="grid h-7 w-7 place-items-center rounded-full text-ink/70 hover:bg-ink/[0.06] disabled:opacity-30"
         disabled={qty <= min}
       >
         −
@@ -77,7 +77,7 @@ function Stepper({
           e.stopPropagation();
           onSet(Math.min(max, qty + 1));
         }}
-        className="grid h-7 w-7 place-items-center rounded-full text-cream/80 hover:bg-white/10 disabled:opacity-30"
+        className="grid h-7 w-7 place-items-center rounded-full text-ink/70 hover:bg-ink/[0.06] disabled:opacity-30"
         disabled={qty >= max}
       >
         +
@@ -187,7 +187,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
             onClick={() => setExploded((v) => !v)}
             aria-pressed={exploded}
             className={`glass rounded-2xl border border-line px-3.5 py-2.5 text-xs font-semibold transition-colors ${
-              exploded ? "text-ember-soft" : "text-cream/80 hover:text-cream"
+              exploded ? "text-ember-soft" : "text-ink/75 hover:text-ink"
             }`}
           >
             <span className="me-1.5">🡕</span>بازکردن لایه‌ها
@@ -197,7 +197,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
             onClick={() =>
               setView((v) => VIEW_ORDER[(VIEW_ORDER.indexOf(v) + 1) % VIEW_ORDER.length])
             }
-            className="glass rounded-2xl border border-line px-3.5 py-2.5 text-xs font-semibold text-cream/80 transition-colors hover:text-cream"
+            className="glass rounded-2xl border border-line px-3.5 py-2.5 text-xs font-semibold text-ink/75 transition-colors hover:text-ink"
           >
             <span className="me-1.5">◉</span>
             {VIEW_LABEL[view]}
@@ -205,7 +205,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
           <button
             type="button"
             onClick={() => setQuality((q) => (q === "high" ? "lite" : "high"))}
-            className="glass rounded-2xl border border-line px-3.5 py-2.5 text-xs font-semibold text-cream/80 transition-colors hover:text-cream"
+            className="glass rounded-2xl border border-line px-3.5 py-2.5 text-xs font-semibold text-ink/75 transition-colors hover:text-ink"
           >
             <span className="me-1.5">✦</span>
             کیفیت {quality === "high" ? "بالا" : "سبک"}
@@ -214,7 +214,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
 
         {/* hint */}
         <div className="pointer-events-none absolute bottom-3 left-1/2 max-w-[88vw] -translate-x-1/2">
-          <span className="chip glass max-w-[88vw] whitespace-normal !text-center !text-cream/70">
+          <span className="chip glass max-w-[88vw] whitespace-normal !text-center !text-ink/70">
             بچرخان با ماوس یا لمس • زوم با اسکرول یا دو انگشت • روی لایه‌ها بزن
           </span>
         </div>
@@ -224,16 +224,16 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
       <aside className="flex flex-col gap-4">
         {/* presets */}
         <div className="card p-4">
-          <p className="mb-3 text-sm font-bold text-cream">شروع سریع</p>
+          <p className="mb-3 text-sm font-bold text-ink">شروع سریع</p>
           <div className="flex flex-wrap gap-2">
             {BURGER_PRESETS.map((p) => (
               <button
                 key={p.id}
                 type="button"
                 onClick={() => setConfig(p.config)}
-                className="group rounded-2xl border border-line bg-white/5 px-3.5 py-2 text-start transition-colors hover:border-ember/60 hover:bg-ember/10"
+                className="group rounded-2xl border border-line bg-sand/60 px-3.5 py-2 text-start transition-colors hover:border-ember/50 hover:bg-ember/10"
               >
-                <span className="block text-sm font-bold text-cream">{p.label}</span>
+                <span className="block text-sm font-bold text-ink">{p.label}</span>
                 <span className="block text-[11px] text-muted">{p.hint}</span>
               </button>
             ))}
@@ -271,7 +271,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
                         selected === id
                           ? "border-ember/70 bg-ember/10"
                           : active
-                            ? "border-line bg-white/[0.04]"
+                            ? "border-line bg-sand/50"
                             : "border-line/60 bg-transparent opacity-70"
                       }`}
                     >
@@ -281,7 +281,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
                       />
                       <span className="min-w-0 flex-1">
                         <span className="flex items-baseline gap-2">
-                          <span className="truncate text-sm font-bold text-cream">{info.name}</span>
+                          <span className="truncate text-sm font-bold text-ink">{info.name}</span>
                           <span className="font-display text-[10px] tracking-wider text-muted">
                             {info.latin}
                           </span>
@@ -332,7 +332,7 @@ export default function BurgerBuilder({ initialConfig, editKey }: BurgerBuilderP
             exit={{ opacity: 0, y: 24 }}
             className="glass fixed bottom-24 left-1/2 z-50 flex max-w-[92vw] -translate-x-1/2 flex-wrap items-center justify-center gap-3 rounded-2xl border border-ember/50 px-5 py-3"
           >
-            <span className="grid h-7 w-7 place-items-center rounded-full bg-ember text-ink">✓</span>
+            <span className="grid h-7 w-7 place-items-center rounded-full bg-emerald-600 text-white">✓</span>
             <span className="text-sm font-bold">برگر دلخواهت به سبد اضافه شد</span>
             <button
               type="button"
@@ -353,7 +353,7 @@ function Summary({ price, kcal, onAdd }: { price: number; kcal: number; onAdd: (
     <div className="flex items-center gap-3 sm:gap-4">
       <div className="min-w-0 flex-1">
         <p className="text-[11px] text-muted">قیمت لحظه‌ای</p>
-        <p className="text-lg font-black text-cream sm:text-xl">{faPrice(price)}</p>
+        <p className="text-lg font-black text-ink sm:text-xl">{faPrice(price)}</p>
       </div>
       <span className="chip hidden shrink-0 sm:inline-flex">{faNum(kcal)} کیلوکالری</span>
       <button type="button" onClick={onAdd} className="btn-primary shrink-0 !px-5 !py-3 sm:!px-6">

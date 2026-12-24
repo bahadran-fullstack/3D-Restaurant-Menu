@@ -93,11 +93,11 @@ export default function CheckoutClient() {
               initial={{ scale: 0 }}
               animate={{ scale: 1 }}
               transition={{ delay: 0.2, type: "spring", stiffness: 200, damping: 14 }}
-              className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-emerald-500 text-3xl text-ink"
+              className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-emerald-600 text-3xl text-white"
             >
               ✓
             </motion.div>
-            <h2 className="section-title mt-4 text-2xl text-cream">
+            <h2 className="section-title mt-4 text-2xl text-ink">
               سفارش آزمایشی تو ثبت شد!
             </h2>
             <p className="font-display mt-2 text-lg font-bold tracking-widest text-ember-soft">
@@ -108,29 +108,29 @@ export default function CheckoutClient() {
           <div className="space-y-4 p-6 text-start">
             <div className="grid gap-3 text-sm sm:grid-cols-2">
               <p className="text-muted">
-                نام: <span className="text-cream">{order.name}</span>
+                نام: <span className="text-ink">{order.name}</span>
               </p>
               <p className="text-muted">
-                تلفن: <span className="text-cream">{order.phone}</span>
+                تلفن: <span className="text-ink">{order.phone}</span>
               </p>
               <p className="text-muted">
-                روش دریافت: <span className="text-cream">{METHOD_LABEL[order.method]}</span>
+                روش دریافت: <span className="text-ink">{METHOD_LABEL[order.method]}</span>
               </p>
               <p className="text-muted">
-                پرداخت: <span className="text-cream">{PAYMENT_LABEL[order.payment]}</span>
+                پرداخت: <span className="text-ink">{PAYMENT_LABEL[order.payment]}</span>
               </p>
             </div>
             {order.address && (
               <p className="text-muted">
-                آدرس: <span className="text-cream">{order.address}</span>
+                آدرس: <span className="text-ink">{order.address}</span>
               </p>
             )}
 
-            <div className="rounded-2xl border border-line bg-ink/40 p-4">
+            <div className="rounded-2xl border border-line bg-sand/60 p-4">
               <ul className="space-y-2 text-sm">
                 {order.items.map((i) => (
                   <li key={i.key} className="flex items-center justify-between gap-3">
-                    <span className="text-cream">
+                    <span className="text-ink">
                       {faNum(i.qty)}× {i.name}
                     </span>
                     <span className="text-muted">{faPrice(i.unitPrice * i.qty)}</span>
@@ -148,7 +148,7 @@ export default function CheckoutClient() {
                     {order.deliveryFee === 0 ? "رایگان" : faPrice(order.deliveryFee)}
                   </span>
                 </div>
-                <div className="flex justify-between font-bold text-cream">
+                <div className="flex justify-between font-bold text-ink">
                   <span>مبلغ کل</span>
                   <span className="text-ember-soft">{faPrice(order.total)}</span>
                 </div>
@@ -182,7 +182,7 @@ export default function CheckoutClient() {
     return (
       <div className="mx-auto max-w-xl px-4 py-24 text-center">
         <p className="text-6xl">🧾</p>
-        <h2 className="section-title mt-6 text-2xl text-cream">
+        <h2 className="section-title mt-6 text-2xl text-ink">
           چیزی برای تسویه نیست
         </h2>
         <p className="mt-3 text-sm leading-7 text-muted">
@@ -206,7 +206,7 @@ export default function CheckoutClient() {
       <div className="space-y-5">
         {/* contact */}
         <section className="card p-5">
-          <h2 className="mb-4 text-lg font-bold text-cream">۱. اطلاعات مشتری</h2>
+          <h2 className="mb-4 text-lg font-bold text-ink">۱. اطلاعات مشتری</h2>
           <div className="grid gap-4 sm:grid-cols-2">
             <label className="block">
               <span className="mb-1.5 block text-xs text-muted">نام و نام خانوادگی *</span>
@@ -214,9 +214,9 @@ export default function CheckoutClient() {
                 value={name}
                 onChange={(ev) => setName(ev.target.value)}
                 placeholder="مثلاً سارا محمدی"
-                className="w-full rounded-xl border border-line bg-ink/60 px-4 py-3 text-sm text-cream outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
+                className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
               />
-              {errors.name && <span className="mt-1 block text-[11px] text-red-400">{errors.name}</span>}
+              {errors.name && <span className="mt-1 block text-[11px] text-red-600">{errors.name}</span>}
             </label>
             <label className="block">
               <span className="mb-1.5 block text-xs text-muted">شمارهٔ موبایل *</span>
@@ -226,16 +226,16 @@ export default function CheckoutClient() {
                 inputMode="tel"
                 dir="ltr"
                 placeholder="09123456789"
-                className="w-full rounded-xl border border-line bg-ink/60 px-4 py-3 text-sm text-cream outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
+                className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
               />
-              {errors.phone && <span className="mt-1 block text-[11px] text-red-400">{errors.phone}</span>}
+              {errors.phone && <span className="mt-1 block text-[11px] text-red-600">{errors.phone}</span>}
             </label>
           </div>
         </section>
 
         {/* method */}
         <section className="card p-5">
-          <h2 className="mb-4 text-lg font-bold text-cream">۲. روش دریافت سفارش</h2>
+          <h2 className="mb-4 text-lg font-bold text-ink">۲. روش دریافت سفارش</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             {(
               [
@@ -251,11 +251,11 @@ export default function CheckoutClient() {
                 className={`rounded-2xl border p-4 text-start transition-all ${
                   method === m.id
                     ? "border-ember bg-ember/10"
-                    : "border-line bg-white/[0.03] hover:border-ember/50"
+                    : "border-line bg-sand/60 hover:border-ember/50"
                 }`}
               >
                 <span className="text-xl">{m.icon}</span>
-                <p className="mt-1 text-sm font-bold text-cream">{m.title}</p>
+                <p className="mt-1 text-sm font-bold text-ink">{m.title}</p>
                 <p className="mt-0.5 text-xs text-muted">{m.desc}</p>
               </button>
             ))}
@@ -269,16 +269,16 @@ export default function CheckoutClient() {
                 onChange={(ev) => setAddress(ev.target.value)}
                 rows={3}
                 placeholder="مثلاً تهران، سعادت‌آباد، بلوار دریا، کوچهٔ بهار، پلاک ۱۲، واحد ۳"
-                className="w-full rounded-xl border border-line bg-ink/60 px-4 py-3 text-sm leading-7 text-cream outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
+                className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm leading-7 text-ink outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
               />
-              {errors.address && <span className="mt-1 block text-[11px] text-red-400">{errors.address}</span>}
+              {errors.address && <span className="mt-1 block text-[11px] text-red-600">{errors.address}</span>}
             </label>
           )}
         </section>
 
         {/* payment + note */}
         <section className="card p-5">
-          <h2 className="mb-4 text-lg font-bold text-cream">۳. پرداخت و توضیحات</h2>
+          <h2 className="mb-4 text-lg font-bold text-ink">۳. پرداخت و توضیحات</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             {(
               [
@@ -294,11 +294,11 @@ export default function CheckoutClient() {
                 className={`rounded-2xl border p-4 text-start transition-all ${
                   payment === p.id
                     ? "border-ember bg-ember/10"
-                    : "border-line bg-white/[0.03] hover:border-ember/50"
+                    : "border-line bg-sand/60 hover:border-ember/50"
                 }`}
               >
                 <span className="text-xl">{p.icon}</span>
-                <p className="mt-1 text-sm font-bold text-cream">{p.title}</p>
+                <p className="mt-1 text-sm font-bold text-ink">{p.title}</p>
                 <p className="mt-0.5 text-xs text-muted">{p.desc}</p>
               </button>
             ))}
@@ -310,7 +310,7 @@ export default function CheckoutClient() {
               onChange={(ev) => setNote(ev.target.value)}
               rows={2}
               placeholder="مثلاً: سس کنار غذا، زنگ واحد ۳ نزنید"
-              className="w-full rounded-xl border border-line bg-ink/60 px-4 py-3 text-sm leading-7 text-cream outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
+              className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm leading-7 text-ink outline-none transition-colors placeholder:text-muted/60 focus:border-ember"
             />
           </label>
         </section>
@@ -319,11 +319,11 @@ export default function CheckoutClient() {
       {/* summary */}
       <aside className="lg:sticky lg:top-24 lg:self-start">
         <div className="card p-5">
-          <h2 className="text-lg font-bold text-cream">خلاصهٔ سفارش</h2>
+          <h2 className="text-lg font-bold text-ink">خلاصهٔ سفارش</h2>
           <ul className="mt-4 max-h-44 space-y-2.5 overflow-auto pe-1 text-sm">
             {items.map((i) => (
               <li key={i.key} className="flex items-start justify-between gap-3">
-                <span className="min-w-0 text-cream">
+                <span className="min-w-0 text-ink">
                   {faNum(i.qty)}× {i.name}
                   {i.config && (
                     <span className="mt-0.5 block truncate text-[10px] text-muted">
@@ -338,13 +338,13 @@ export default function CheckoutClient() {
           <dl className="mt-4 space-y-2.5 border-t border-line pt-4 text-sm">
             <div className="flex justify-between text-muted">
               <dt>جمع اقلام</dt>
-              <dd className="text-cream">{faPrice(subtotal)}</dd>
+              <dd className="text-ink">{faPrice(subtotal)}</dd>
             </div>
             <div className="flex justify-between text-muted">
               <dt>هزینهٔ پیک</dt>
-              <dd className="text-cream">{fee === 0 ? "رایگان" : faPrice(fee)}</dd>
+              <dd className="text-ink">{fee === 0 ? "رایگان" : faPrice(fee)}</dd>
             </div>
-            <div className="flex justify-between border-t border-line pt-3 font-bold text-cream">
+            <div className="flex justify-between border-t border-line pt-3 font-bold text-ink">
               <dt>مبلغ نهایی</dt>
               <dd className="text-lg font-black text-ember-soft">{faPrice(total)}</dd>
             </div>
