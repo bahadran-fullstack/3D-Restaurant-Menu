@@ -65,10 +65,10 @@ function CameraRig({ view }: { view: ViewPreset }) {
 function Stage({ quality }: { quality: Quality }) {
   return (
     <>
-      {/* bright daylight studio tuned for the light theme */}
-      <ambientLight intensity={0.55} />
-      <directionalLight position={[4, 6, 3]} intensity={1.0} color="#fff6e6" />
-      <directionalLight position={[-5, 3, -4]} intensity={0.55} color="#e8eefc" />
+      {/* neutral white studio lighting for the cool light theme */}
+      <ambientLight intensity={0.6} />
+      <directionalLight position={[4, 6, 3]} intensity={1.05} color="#ffffff" />
+      <directionalLight position={[-5, 3, -4]} intensity={0.5} color="#eef2f7" />
       <pointLight
         position={[0, 3.4, 2.6]}
         intensity={4.5}
@@ -87,16 +87,16 @@ function Stage({ quality }: { quality: Quality }) {
         />
         <Lightformer
           form="rect"
-          intensity={1.5}
-          color="#ffe3bd"
+          intensity={1.4}
+          color="#f0f4f8"
           position={[-5, 2, -3]}
           rotation-y={Math.PI / 2}
           scale={[6, 3, 1]}
         />
         <Lightformer
           form="rect"
-          intensity={1.1}
-          color="#dfe8ff"
+          intensity={1.0}
+          color="#e8edf3"
           position={[5, 1.5, 3]}
           rotation-y={-Math.PI / 2}
           scale={[6, 3, 1]}
@@ -111,12 +111,12 @@ function Stage({ quality }: { quality: Quality }) {
       </Environment>
       <ContactShadows
         position={[0, -0.13, 0]}
-        opacity={0.32}
+        opacity={0.28}
         scale={10}
         blur={3}
         far={4.5}
         resolution={quality === "high" ? 512 : 256}
-        color="#8a5a33"
+        color="#5b6472"
       />
     </>
   );

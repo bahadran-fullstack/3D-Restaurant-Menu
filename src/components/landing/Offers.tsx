@@ -8,7 +8,7 @@ import { faPrice } from "@/lib/format";
 const ACCENTS: Record<string, { border: string; glow: string; text: string }> = {
   ember: {
     border: "border-ember/40",
-    glow: "from-ember/20",
+    glow: "from-ember/12",
     text: "text-ember-soft",
   },
   cream: {

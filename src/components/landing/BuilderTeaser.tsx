@@ -15,10 +15,10 @@ const BULLETS = [
 export default function BuilderTeaser() {
   return (
     <section className="mx-auto max-w-7xl px-4 pb-20 sm:px-6">
-      <div className="relative overflow-hidden rounded-[2.2rem] border border-ember/25 bg-gradient-to-b from-card to-coal p-6 sm:p-10">
+      <div className="relative overflow-hidden rounded-[2.2rem] border border-line bg-gradient-to-b from-card to-coal p-6 sm:p-10">
         <div
           aria-hidden
-          className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-ember/15 blur-[80px]"
+          className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-slate-300/40 blur-[80px]"
         />
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <motion.div

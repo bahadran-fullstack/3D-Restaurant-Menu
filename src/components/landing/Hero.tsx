@@ -36,7 +36,7 @@ export default function Hero() {
         className="absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(#231712 1px, transparent 1px), linear-gradient(90deg, #231712 1px, transparent 1px)",
+            "linear-gradient(#171c26 1px, transparent 1px), linear-gradient(90deg, #171c26 1px, transparent 1px)",
           backgroundSize: "56px 56px",
         }}
       />
@@ -114,7 +114,7 @@ export default function Hero() {
         >
           <div
             aria-hidden
-            className="absolute left-1/2 top-1/2 h-[60%] w-[70%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-ember/15 blur-[90px]"
+            className="absolute left-1/2 top-1/2 h-[60%] w-[70%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-slate-300/50 blur-[90px]"
           />
           <Scene3D
             className="h-full w-full"
@@ -129,7 +129,7 @@ export default function Hero() {
               key={c.text}
               aria-hidden
               style={{ animationDelay: c.delay }}
-              className={`chip glass absolute ${c.className} hidden animate-float !border-ember/30 !text-ink/75 md:inline-flex`}
+              className={`chip glass absolute ${c.className} hidden animate-float !border-line !text-ink/75 md:inline-flex`}
             >
               {c.text}
             </span>

@@ -27,7 +27,7 @@ function TabButton({
       aria-pressed={active}
       className={`flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-sm transition-all ${
         active
-          ? "border-ember bg-ember text-ink font-bold shadow-[0_8px_30px_-8px_rgba(234,88,12,0.45)]"
+          ? "border-ember bg-ember text-white font-bold shadow-[0_8px_30px_-8px_rgba(240,90,40,0.4)]"
           : "border-line bg-white text-muted hover:border-ember/50 hover:text-ink"
       }`}
     >

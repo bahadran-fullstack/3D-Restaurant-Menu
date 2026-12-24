@@ -59,7 +59,7 @@ export default function ProductCard({
         onMouseMove={onMove}
         onMouseLeave={onLeave}
         style={{ rotateX: rx, rotateY: ry, transformStyle: "preserve-3d" }}
-        className="card group flex h-full flex-col overflow-hidden transition-shadow duration-300 hover:shadow-[0_24px_60px_-24px_rgba(255,122,26,0.25)]"
+        className="card group flex h-full flex-col overflow-hidden transition-shadow duration-300 hover:shadow-[0_24px_60px_-24px_rgba(240,90,40,0.18)]"
       >
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
